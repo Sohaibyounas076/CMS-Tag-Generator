@@ -288,7 +288,7 @@
         <input type="date" id="tagDate">
       </div>
     </div>
-    <div class="hint">ٹیگ نمبر خود بخود اس format میں بنے گا: UA-D/M/YYYY-سیریل</div>
+    <div class="hint">ٹیگ نمبر خود بخود اس format میں بنے گا: BHC-D/M/YYYY-سیریل</div>
 
     <label>تفتیشی آفیسر</label>
     <select id="investigatingOfficer">
@@ -319,7 +319,7 @@
         <span>تھانہ بھلوال سٹی </span>
         <span>ضلع سرگودھا</span>
       </div>
-      <div class="letter-meta" id="pv-tag">UA-___/___/____-___</div>
+      <div class="letter-meta" id="pv-tag">BHC-___/___/____-___</div>
       <div class="letter-body" id="pv-body"></div>
       <div class="sign-row">
       	<div class="sign-block">
@@ -387,7 +387,7 @@ function formatTag(){
     mPart = parseInt(m,10);
     yPart = y;
   }
-  return `UA-${dPart}/${mPart}/${yPart}-${serial}`;
+  return `BHC-${dPart}/${mPart}/${yPart}-${serial}`;
 }
 
 function renderLetter(){
